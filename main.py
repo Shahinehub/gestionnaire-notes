@@ -1,3 +1,27 @@
+FICHIER = "notes.txt"
+
+
+def charger_notes():
+    notes = []
+    try:
+        fichier = open(FICHIER, "r", encoding="utf-8")
+    except FileNotFoundError:
+        return notes
+    for ligne in fichier:
+        morceaux = ligne.strip().split(";")
+        if len(morceaux) == 2:
+            notes.append([morceaux[0], float(morceaux[1])])
+    fichier.close()
+    return notes
+
+
+def sauvegarder_notes(notes):
+    fichier = open(FICHIER, "w", encoding="utf-8")
+    for note in notes:
+        fichier.write(note[0] + ";" + str(note[1]) + "\n")
+    fichier.close()
+
+
 def ajouter_note(notes):
     matiere = input("Matiere : ").replace(";", " ")
     texte = input("Note sur 20 : ").replace(",", ".")
@@ -38,7 +62,7 @@ def supprimer_note(notes):
 
 
 def main():
-    notes = []
+    notes = charger_notes()
     choix = ""
     while choix != "0":
         print()
@@ -49,10 +73,12 @@ def main():
         choix = input("Votre choix : ")
         if choix == "1":
             ajouter_note(notes)
+            sauvegarder_notes(notes)
         elif choix == "2":
             afficher_notes(notes)
         elif choix == "3":
             supprimer_note(notes)
+            sauvegarder_notes(notes)
         elif choix != "0":
             print("Choix inconnu.")
 
