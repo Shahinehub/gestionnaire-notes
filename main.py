@@ -61,6 +61,16 @@ def supprimer_note(notes):
         print("Numero inconnu.")
 
 
+def afficher_moyenne(notes):
+    if len(notes) == 0:
+        print("Aucune note.")
+        return
+    total = 0
+    for note in notes:
+        total = total + note[1]
+    print("Moyenne :", round(total / len(notes), 2))
+
+
 def main():
     notes = charger_notes()
     choix = ""
@@ -69,6 +79,7 @@ def main():
         print("1. Ajouter une note")
         print("2. Afficher les notes")
         print("3. Supprimer une note")
+        print("4. Afficher la moyenne")
         print("0. Quitter")
         choix = input("Votre choix : ")
         if choix == "1":
@@ -79,6 +90,8 @@ def main():
         elif choix == "3":
             supprimer_note(notes)
             sauvegarder_notes(notes)
+        elif choix == "4":
+            afficher_moyenne(notes)
         elif choix != "0":
             print("Choix inconnu.")
 

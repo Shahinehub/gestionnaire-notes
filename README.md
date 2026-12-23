@@ -15,6 +15,7 @@ Projet realise a l'EPF pour apprendre a suivre un developpement avec Git et GitH
 - Ajouter une note et afficher les notes
 - Supprimer une note
 - Sauvegarder les notes dans un fichier
+- Calculer la moyenne
 
 ## Lancer le programme
 ```
