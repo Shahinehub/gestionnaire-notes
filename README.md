@@ -13,6 +13,7 @@ Projet realise a l'EPF pour apprendre a suivre un developpement avec Git et GitH
 
 ## Fonctionnalites realisees
 - Ajouter une note et afficher les notes
+- Supprimer une note
 
 ## Lancer le programme
 ```
