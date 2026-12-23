@@ -12,4 +12,9 @@ Projet realise a l'EPF pour apprendre a suivre un developpement avec Git et GitH
 - Git et GitHub
 
 ## Fonctionnalites realisees
-- Aucune pour le moment
+- Ajouter une note et afficher les notes
+
+## Lancer le programme
+```
+python main.py
+```
