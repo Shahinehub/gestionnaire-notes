@@ -1,23 +1,25 @@
 # Gestionnaire de notes d'examen
 
 ## Contexte
-Projet realise a l'EPF pour apprendre a suivre un developpement avec Git et GitHub.
+Projet réalisé à l'EPF pour apprendre à suivre un développement avec Git et GitHub.
 
 ## Objectifs
-- Gerer ses notes d'examen depuis le terminal.
-- Construire le programme par etapes, avec un commit a chaque etape.
+- Gérer ses notes d'examen depuis le terminal.
+- Construire le programme par étapes, avec un commit à chaque étape.
 
-## Technologies utilisees
+## Technologies utilisées
 - Python 3
 - Git et GitHub
 
-## Fonctionnalites realisees
+## Fonctionnalités réalisées
 - Ajouter une note et afficher les notes
 - Supprimer une note
 - Sauvegarder les notes dans un fichier
 - Calculer la moyenne
 
-## Lancer le programme
+## Ouvrir et exécuter le programme
+Depuis le dossier du projet :
 ```
-python main.py
+python src/main.py
 ```
+Le code se trouve dans `src/main.py`. Les notes sont enregistrées dans `notes.txt`.
